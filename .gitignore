@@ -1,0 +1,41 @@
+# --- NetBeans (Java)
+nbproject/private/
+build/
+dist/
+nbactions.xml
+nb-configuration.xml
+
+
+
+
+
+
+
+
+
+
+
+[200~cat > .gitignore << "EOF"
+# --- NetBeans (Java)
+nbproject/private/
+build/
+dist/
+nbactions.xml
+nb-configuration.xml
+
+# --- Java
+*.class
+*.log
+hs_err_pid*
+
+# --- VS Code
+.vscode/
+
+# --- IDE genéricos
+.idea/
+*.iml
+
+# --- Archivos temporales
+*.tmp
+.DS_Store
+Thumbs.db
